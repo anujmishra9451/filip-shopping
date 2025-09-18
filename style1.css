@@ -1,0 +1,291 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background-color: #f4f7fa;
+  padding-top: 60px; 
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background-color: #0061c2;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  position: fixed;   
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;    
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff200;
+}
+
+.search-bar {
+  flex: 1;
+  margin: 10px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* ---------- CATEGORIES ---------- */
+.categories {
+  display: flex;
+  justify-content: space-around;
+  background-color: white;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+  flex-wrap: wrap;
+}
+
+.categories div {
+  text-align: center;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.3s ease;
+  flex: 1 1 80px;
+}
+
+.categories img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 5px;
+}
+
+/* ---------- SLIDER ---------- */
+.slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: white;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1;
+}
+
+.slide-btn.left {
+  left: 0;
+}
+
+.slide-btn.right {
+  right: 0;
+}
+
+/* ---------- DEALS & PRODUCTS ---------- */
+.deals-layout {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  background-color: #fff;
+  flex-wrap: wrap;
+}
+
+.product-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+  scroll-behavior: smooth;
+  flex: 1;
+}
+
+.product-card {
+  min-width: 140px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.product-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+.promo-banner {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.promo-banner img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* ---------- OFFERS ---------- */
+.offers-row {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.offer-card {
+  flex: 1 1 250px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.offer-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* ---------- HORIZONTAL SCROLL ---------- */
+.horizontal-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  scroll-behavior: smooth;
+}
+
+.horizontal-product-card {
+  min-width: 160px;
+  background: #fff;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.horizontal-product-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background-color: #1c1c1c;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-column {
+  flex: 1 1 180px;
+  margin: 20px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  padding-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---------- RESPONSIVE MEDIA QUERIES ---------- */
+@media (max-width: 1024px) {
+  .deals-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+  .promo-banner {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-icons {
+    margin-top: 10px;
+  }
+  .offers-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories div {
+    flex: 1 1 45%;
+    margin-bottom: 10px;
+  }
+  .product-card, .category-card, .horizontal-product-card {
+    min-width: 120px;
+  }
+  .logo {
+    font-size: 18px;
+  }
+  .search-bar input {
+    font-size: 14px;
+    padding: 8px;
+  }
+}

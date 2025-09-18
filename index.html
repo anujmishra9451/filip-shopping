@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genius shopping.com</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Genius-shop</div>
+  <div class="search-bar">
+    <input type="text" placeholder="Search for Products, Brands and More" />
+  </div>
+  <div class="nav-icons">
+    <a href="#">Login</a>
+    <a href="#">Cart</a>
+    <a href="#">Become a Seller</a>
+  </div>
+</header>
+<div class="categories">
+  <div><img src="https://img.icons8.com/color/48/sale.png"/><br>Top Offers</div>
+  <div><img src="https://img.icons8.com/color/48/smartphone-tablet.png"/><br>Mobiles</div>
+  <div><img src="https://img.icons8.com/color/48/tv.png"/><br>TVs</div>
+  <div><img src="https://img.icons8.com/color/48/controller.png"/><br>Electronics</div>
+  <div><img src="https://img.icons8.com/color/48/shirt.png"/><br>Fashion</div>
+  <div><img src="https://img.icons8.com/color/48/sofa.png"/><br>Furniture</div>
+  <div><img src="https://img.icons8.com/color/48/airport.png"/><br>Flights</div>
+  <div><img src="https://img.icons8.com/color/48/grocery-bag.png"/><br>Grocery</div>
+</div>
+<!-- Image Slider -->
+  <section class="slider">
+    <button class="slide-btn left" onclick="prevSlide()">&#10094;</button>
+    <div class="slides">
+      <img src="/photo/sli3.png" class="slide active" alt="Slide 1"/>
+      <img src="/photo/sli4.png" class="slide" alt="Slide 2"/>
+      <img src="/photo/sli5.png" class="slide" alt="Slide 3"/>
+    </div>
+    <button class="slide-btn right" onclick="nextSlide()">&#10095;</button>
+    <div class="dots">
+      <span class="dot active-dot" onclick="setSlide(0)"></span>
+      <span class="dot" onclick="setSlide(1)"></span>
+      <span class="dot" onclick="setSlide(2)"></span>
+    </div>
+  </section>
+   <h2 class="deals-heading">Best Deals on Smartphones</h2>
+  <div class="deals-layout">
+    <div class="product-scroll">
+      <div class="product-card">
+        <img src="/photo/Motorola g85.webp" alt="Motorola G85" />
+        <p>Motorola G85 5G<br><strong>from 14999*</strong></p>
+      </div>
+      <div class="product-card">
+        <img src="/photo/oppo.webp" alt="Oppo K13" />
+        <p>Oppo K13 5G<br><strong>from 16499*</strong></p>
+      </div>
+      <div class="product-card">
+        <img src="photo/Motorola g45.webp" alt="Motorola G45" />
+        <p>Motorola G45 5G<br><strong>From 10999*</strong></p>
+      </div>
+      <div class="product-card">
+        <img src="/photo/Realme.webp" alt="Realme P3" />
+        <p>Realme P3 5G<br><strong>From 14999</strong></p>
+      </div>
+      <div class="product-card">
+        <img src="/photo/poco.webp" alt="POCO F7" />
+        <p>POCO F7 5G<br><strong>from 29999*</strong></p>
+      </div>
+      
+    </div>
+
+    <div class="promo-banner">
+      <img src="/photo/wireless.webp" alt="Promo Banner" />
+    </div>
+  </div>
+
+
+    <h2 class="category-heading">Home</h2>
+  <div class="category-scroll">
+    <div class="category-card">
+      <img src="/photo/mosquito-original.webp" alt="Mosquito Nets" />
+      <p>Mosquito Nets<br><strong>From ₹249</strong></p>
+    </div>
+    <div class="category-card">
+      <img src="/photo/dinner-set.webp" alt="Dinner Sets" />
+      <p>Dinner Sets<br><strong>From ₹499</strong></p>
+    </div>
+    <div class="category-card">
+      <img src="/photo/jug.webp" alt="Jugs" />
+      <p>Jugs<br><strong>Extra 20% Off</strong></p>
+    </div>
+    <div class="category-card">
+      <img src="/photo/gais-stop.webp" alt="Gas Stoves" />
+      <p>Gas Stoves<br><strong>From ₹999</strong></p>
+    </div>
+    <div class="category-card">
+      <img src="/photo/Casserole.webp" alt="Casserole" />
+      <p>Casserole<br><strong>From ₹299</strong></p>
+    </div>
+    <div class="category-card">
+      <img src="/photo/mop.webp" alt="Mop Set" />
+      <p>Mop Set<br><strong>From ₹499</strong></p>
+    </div>
+    <div class="category-card">
+      <img src="/photo/milton.webp" alt="Flask" />
+      <p>Milton Lunch Boxes<br><strong>From ₹299</strong></p>
+    </div>
+    <div class="category-card">
+      <img src="/photo/mop.webp" alt="Mop Set" />
+      <p>Mop Set<br><strong>From ₹499</strong></p>
+    </div>
+  </div>
+  <div class="offers-row">
+  <div class="offer-card">
+    <img src="/photo/skin care.webp" alt="Skin Care Offer">
+  </div>
+  <div class="offer-card">
+    <img src="/photo/electric ride.webp" alt="Electric Ride-ons">
+  </div>
+  <div class="offer-card">
+    <img src="/photo/fastive.webp" alt="Festive Aroma">
+  </div>
+</div>
+<div class="offers-row">
+  <div class="offer-card">
+    <img src="/photo/high 1 sum.webp" alt="Skin Care Offer">
+  </div>
+  <div class="offer-card">
+    <img src="/photo/core.webp" alt="Festive Aroma">
+  </div>
+  <div class="offer-card">
+    <img src="/photo/kurta.webp" alt="Festive Aroma">
+  </div>
+</div>
+<section class="horizontal-scroll-section">
+  <h2>Furniture</h2>
+  <div class="horizontal-scroll">
+    <div class="horizontal-product-card">
+      <img src="/photo/bean.webp" alt="Bean Bag" />
+      <p>Bean Bag<br><strong>from ₹999</strong></p>
+    </div>
+    <div class="horizontal-product-card">
+      <img src="/photo/beds.webp" alt="Beds" />
+      <p>Beds<br><strong>From ₹6,999</strong></p>
+    </div>
+    <div class="horizontal-product-card">
+      <img src="/photo/port table.webp" alt="Laptop Table" />
+      <p>Portable laptop table<br><strong>from ₹399</strong></p>
+    </div>
+    <div class="horizontal-product-card">
+      <img src="/photo/offics.webp" alt="Office Chair" />
+      <p>Office Chairs<br><strong>From ₹2,490</strong></p>
+    </div>
+    <div class="horizontal-product-card">
+      <img src="/photo/sofa.webp" alt="Sofas" />
+      <p>Sofas<br><strong>From ₹5,499</strong></p>
+    </div>
+    <div class="horizontal-product-card">
+      <img src="/photo/tv-unit.webp" alt="TV Unit" />
+      <p>TV Units<br><strong>from ₹1,999</strong></p>
+    </div>
+    <div class="horizontal-product-card">
+      <img src="/photo/furniture.webp" alt="Mattress" />
+      <p>Furniture deals<br><strong>From ₹ 999</strong></p>
+    </div>
+    <div class="horizontal-product-card">
+      <img src="/photo/wardor.webp" alt="Mattress" />
+      <p>wardor<br><strong>From ₹1,999</strong></p>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>ABOUT</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Genius Stories</a>
+      <a href="#">Press</a>
+      <a href="#">Corporate Information</a>
+    </div>
+    <div class="footer-column">
+      <h4>GROUP COMPANIES</h4>
+      <a href="#">Myntra</a>
+      <a href="#">Cleartrip</a>
+      <a href="#">Shopsy</a>
+    </div>
+    <div class="footer-column">
+      <h4>HELP</h4>
+      <a href="#">Payments</a>
+      <a href="#">Shipping</a>
+      <a href="#">Cancellation & Returns</a>
+      <a href="#">FAQ</a>
+    </div>
+    <div class="footer-column">
+      <h4>CONSUMER POLICY</h4>
+      <a href="#">Cancellation & Returns</a>
+      <a href="#">Terms Of Use</a>
+      <a href="#">Security</a>
+      <a href="#">Privacy</a>
+      <a href="#">Sitemap</a>
+      <a href="#">Grievance Redressal</a>
+      <a href="#">EPR Compliance</a>
+    </div>
+    <div class="footer-column">
+      <h4>Mail Us:</h4>
+      <p>
+        Genius Internet Pvt. Ltd,<br>
+        Buildings Alyssa, Begonia &<br>
+        Clove Embassy Tech Village,<br>
+        Outer Ring Road, Devarabeesanahalli Village,<br>
+        Bengaluru, 560103,<br>
+        Karnataka, India
+      </p>
+      <h4>Social:</h4>
+      <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="#">Become a Seller</a>
+      <a href="#">Advertise</a>
+      <a href="#">Genius Cards</a>
+      <a href="#">Help Center</a>
+    </div>
+    <p>&copy; 2007-2025 Genius.com</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
